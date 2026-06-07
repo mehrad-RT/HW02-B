@@ -1,0 +1,19 @@
+{
+  "dataset_version": "v1_student",
+  "entity_column": "listing_id",
+  "cutoff_date": "2026-08-11",
+  "history_start_date": "2026-05-13",
+  "label_end_date": "2026-09-10",
+  "past_window_days": 90,
+  "future_window_days": 30,
+  "high_demand_threshold": 0.3,
+  "source_tables": [
+    "core.listing",
+    "core.host",
+    "core.neighbourhood",
+    "core.review",
+    "core.calendar_day"
+  ],
+  "target_definition": "high_demand_proxy = 1 if future_available_rate_30d <= 0.30",
+  "exclusion_rules": "Dropped columns with >95% missing or constant values."
+}

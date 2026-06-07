@@ -1,0 +1,8 @@
+table,column,pii_type,decision,reason
+listing,listing_id,entity identifier,keep as entity key only,needed to define one row per listing; not a model input
+listing,host_id,entity identifier,drop,links to host PII
+host,host_pseudo_id,pseudo identifier,drop,links to host identity
+listing,license,sensitive string,drop,can contain personal names or IDs
+review,review_id,entity identifier,drop,"unique review ID, not useful"
+review,reviewer_id,entity identifier,drop,links to reviewer PII
+review,reviewer_pseudo_id,pseudo identifier,drop,links to reviewer identity
